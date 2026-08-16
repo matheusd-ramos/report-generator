@@ -1,0 +1,6 @@
+moradia:0
+compras_online:0
+comida:0
+saude:0
+transporte:0
+mercado:0

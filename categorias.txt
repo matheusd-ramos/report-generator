@@ -1,0 +1,9 @@
+receitas:salario,pagamento,remuneracao,recebido,deposito,recebida,resgate
+moradia:imobiliaria,imobiliária,condominio,aluguel,locacao,locação,imovel,construa,leroy,construcao,construção,materiais,construamais,atacarejao,multi,coisas,doce lar
+compras_online:mercado livre,mercadolivre,amazon,aliexpress,shein,magalu,americanas,submarino,carrefour online,shopee,shpp
+mercado:supermercado,supermercados,epa,abc,sacolao,sacolão,verdemar,carrefour,assai,atacadao,atacadão,hiper,super,pomar,emporio,apoio,shopvale
+transferencias:transferencia,ted,doc,enviado,pagamento,enviada
+transporte:uber,99,taxi,combustivel,posto,ipiranga,petrobras,br,shell,aguia,estacionamento,santana,auto
+comida:ifood,ubereats,restaurante,bar,lanchonete,acai,padaria,burger,mc donalds,mcdonalds,subway,pizza,churrascaria,bar,sorverao,sorveteria,sorvetes,cafe,bobs,grelhados,garapao,flor,vale,porks,doceria,kfc,ripa,pastelaria,pastelandia,xenxem,jah,xem xem,bk
+saude:farmacia,drogaria,droga raia,drogasil,pacheco,laboratorio,consultorio,clinica
+outros:
